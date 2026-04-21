@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:claudecertifications.com)",
+      "Bash(pandoc --version e altri comandi pandoc)",
+      "Bash(py --version)",
+      "Bash(py3 --version)",
+      "Bash(pandoc.exe --version)",
+      "Bash(pip3 list *)",
+      "Bash(pip list *)",
+      "Bash(npm list *)",
+      "Bash(pip3 install *)",
+      "Bash(py -m pip install fpdf2 markdown)",
+      "Bash(py -m pip install markdown)",
+      "Skill(update-config)",
+      "Bash(py generate_pdfs.py)",
+      "Bash(py -c ' *)",
+      "Bash(py *)"
+    ]
+  }
+}
